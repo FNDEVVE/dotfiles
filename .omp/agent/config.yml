@@ -1,0 +1,141 @@
+setupVersion: 3
+composer:
+  bar:
+    - mode
+    - path
+    - cost
+  tokenRate: true
+  shape: box
+  providerIcon: true
+  predictionAlternatives: true
+github:
+  enabled: true
+commands:
+  enableOpencodeProject: false
+  enableClaudeProject: false
+modelRoles:
+  smol: opencode-go/deepseek-v4.1-flash
+dev:
+  autoqaConsent: granted
+display:
+  subagentLivePreview: true
+  usage:
+    items:
+      - turn.time
+      - turn.tokens
+      - turn.cost
+      - request.cache
+      - request.rate
+  cacheMissMarker: true
+  pinnedAgents: full
+task:
+  showResolvedModelBadge: true
+  workerThreads: 8
+  maxConcurrency: 64
+  maxRecursionDepth: 2
+  isolation:
+    enabled: true
+  enableLsp: true
+  autoParallel: suggest
+  enableEffort: true
+  maxEffort: high
+  eager: preferred
+  structured: true
+tier:
+  openai: none
+spotlight:
+  experiment:
+    enabled: true
+symbolPreset: nerd
+thinkingProgressUpdates: true
+spelling:
+  autocorrect: false
+  autocomplete: ngram
+compaction:
+  handoffSaveToDisk: true
+  experimentalContextManagement: true
+  idleMethodOrder:
+    - spotlight
+    - remote
+  spotlightTargetTokens: 64000
+tui:
+  autoGraph: always
+  screen: fullscreen
+  codeFrame: true
+find:
+  enabled: auto
+branchSummary:
+  enabled: true
+lsp:
+  diagnosticsOnEdit: true
+  formatOnWrite: true
+generate_image:
+  enabled: true
+astGrep:
+  enabled: true
+providers:
+  fetch: parallel
+  webKeyless: false
+  openaiLiveSteering: true
+  openaiResponsesWebsockets: true
+  openaiExternalWebAccess: true
+statusLine:
+  preset: nerd
+expandThinkingBlocks: true
+defaultThinkingLevel: persistent
+images:
+  urls:
+    backends:
+      - provider-files
+      - tailscale
+      - cloudflared
+interruptMode: wait
+stt:
+  enabled: true
+update:
+  auto: true
+features:
+  unexpectedStopDetection: smart
+bashInterceptor:
+  enabled: true
+exa:
+  enabled: false
+disabledExtensions:
+  - skill:writing-shape
+  - skill:writing-fragments
+  - skill:writing-beats
+  - skill:writing-for-agents
+  - skill:visual-explainer
+  - skill:to-tickets
+  - skill:to-spec
+  - skill:to-questionnaire
+  - skill:setup-matt-pocock-skills
+  - skill:reverse-engineer-anything
+  - skill:retro
+  - skill:visual-pr
+  - skill:plannotator-setup-goal
+  - skill:plannotator-review
+  - skill:plannotator-last
+  - skill:plannotator-inbox
+  - skill:plannotator-compound
+  - skill:plannotator-annotate
+  - skill:plannotator
+  - skill:grilling
+  - skill:grill-with-docs
+  - skill:grill-me
+  - skill:domain-modeling
+  - skill:diagram
+  - skill:codebase-design
+  - skill:ask-matt
+  - rule:go-add-cleanup
+  - rule:go-bench-loop
+  - rule:go-exp-promoted
+  - rule:go-ioutil
+  - rule:go-join-hostport
+  - rule:go-new-expr
+  - rule:go-rand-v2
+  - skill:interrogate
+  - skill:improve-codebase-architecture
+disabledProviders:
+  - builtin-defaults
+hideThinkingBlock: false
